@@ -1,0 +1,6 @@
+{
+  "name": "StagePass",
+  "description": "Event ticketing application integrating OOP event hierarchy, custom exceptions, generics, stream revenue reports, concurrent thread-safe booking, and local Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
